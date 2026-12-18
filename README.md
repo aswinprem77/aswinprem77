@@ -8,11 +8,11 @@ I'm a Computer Science student at Christ University, Bangalore, building practic
 
 ## Selected projects
 
-| Project | What I'm building |
+| Project | Overview |
 | --- | --- |
 | [Financial Research Copilot](https://github.com/aswinprem77/Finance-Research-Copilot) | SEC filing research with XBRL comparisons, hybrid retrieval, rule-based screening, and cited research memos. |
 | [FinGuard AI](https://github.com/aswinprem77/finValidator) | Evidence-backed transaction investigation using deterministic policies and an optional Gemini fallback, with auditable decisions on synthetic data. |
-| [StockDebate.AI](https://github.com/aswinprem77/FinDebate-Ai) | Multi-perspective stock analysis prototype with FastAPI, PostgreSQL, React, and a mocked analyst/judge workflow. |
+| [StockDebate.AI](https://github.com/aswinprem77/FinDebate-Ai) | Archived multi-perspective stock analysis prototype with FastAPI, PostgreSQL, React, and a mocked analyst/judge workflow. |
 | [Regime-Aware Options Pricing](https://github.com/aswinprem77/REGIME_PRICING_SYSTEM) | Quantitative research on regime-aware Black–Scholes and Merton pricing with risk-controlled allocation. |
 
 **Currently researching:** RetrievalLab, a document retrieval and evaluation workbench exploring BM25, dense retrieval, reciprocal rank fusion, cross-encoder reranking, and citation grounding.
