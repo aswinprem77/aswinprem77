@@ -5,17 +5,7 @@
 I'm a Computer Science student at Christ University, Bangalore, building practical software with Python and Java. My current focus is reliable AI systems: retrieval, grounded answers, evaluation, and backend services. I'm particularly interested in applications of AI to financial research and decision support.
 
 [LinkedIn](https://www.linkedin.com/in/aswinprempp/) · [Microsoft Certified: Azure AI Fundamentals](https://www.credly.com/badges/7f4b0f2c-3a7a-429b-84da-1698d8349709/public_url)
-
-## Selected projects
-
-| Project | Overview |
-| --- | --- |
-| [Financial Research Copilot](https://github.com/aswinprem77/Finance-Research-Copilot) | SEC filing research with XBRL comparisons, hybrid retrieval, rule-based screening, and cited research memos. |
-| [FinGuard AI](https://github.com/aswinprem77/finValidator) | Evidence-backed transaction investigation using deterministic policies and an optional Gemini fallback, with auditable decisions on synthetic data. |
-| [StockDebate.AI](https://github.com/aswinprem77/FinDebate-Ai) | Archived multi-perspective stock analysis prototype with FastAPI, PostgreSQL, React, and a mocked analyst/judge workflow. |
-| [Regime-Aware Options Pricing](https://github.com/aswinprem77/REGIME_PRICING_SYSTEM) | Quantitative research on regime-aware Black–Scholes and Merton pricing with risk-controlled allocation. |
-
-**Currently researching:** RetrievalLab, a document retrieval and evaluation workbench exploring BM25, dense retrieval, reciprocal rank fusion, cross-encoder reranking, and citation grounding.
+.
 
 ## Open-source contributions
 
